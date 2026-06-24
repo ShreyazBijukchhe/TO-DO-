@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Reminder</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Todo Reminder</h1>
+      <section class="panel">
+        <h2>Add a New Task</h2>
+        <form id="task-form">
+          <label>
+            Task name
+            <input
+              type="text"
+              id="task-title"
+              placeholder="Enter a task"
+              required
+            />
+          </label>
+          <label>
+            Due date
+            <input type="date" id="task-date" required />
+          </label>
+          <label>
+            Due time
+            <input type="time" id="task-time" required />
+          </label>
+          <label>
+            Notes
+            <textarea
+              id="task-notes"
+              rows="3"
+              placeholder="Optional details"
+            ></textarea>
+          </label>
+          <button type="submit" class="primary">Add Task</button>
+        </form>
+        <p class="hint">
+          This app schedules a reminder 2 hours before the deadline. Keep the
+          page open for notifications, and allow browser notifications.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Task List</h2>
+        <div id="task-list" class="task-list"></div>
+        <p id="empty-message" class="empty-message">
+          No tasks yet. Add one above.
+        </p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
